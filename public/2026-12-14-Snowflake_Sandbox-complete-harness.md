@@ -7,8 +7,8 @@ tags:
   - 初心者
   - ハーネス
 private: true
-updated_at: ''
-id: null
+updated_at: '2026-12-03T07:21:27+09:00'
+id: 4105253776d7056c0adf
 organization_url_name: null
 slide: false
 ignorePublish: false
@@ -34,7 +34,7 @@ Claude Code の裏側の仕組みを知るために最小構成を作ってみ�
 
 質問すると、AI が必要に応じて SQL を書き、ハーネスがそれを実行し、答えが出るまで AI_COMPLETE を繰り返し呼ぶ CLI です。「使っているウェアハウスとロールを教えて」と聞いたときのやり取りが次の図です。
 
-![1 問分のやり取り](https://raw.githubusercontent.com/alfortx/qiita-articles/main/public/sequence-v2.png)
+![1 問分のやり取り](https://raw.githubusercontent.com/alfortx/qiita-articles/main/public/sequence-v3.png)
 
 この 1 問の裏で、AI_COMPLETE は 2 回呼ばれています。1 回目で AI が run_sql を選び、ハーネスがその SQL を実行しました。2 回目で AI はその結果を読んで answer を選び、ハーネスはループを抜けて返答を返しています。この「選ぶ → 実行する → 結果を渡して呼び直す」の繰り返しが、エージェントループです。
 
@@ -128,6 +128,8 @@ TOOL_PROMPT = """
 ```
 
 `enum` で、`action` に入れられる値を `run_sql` と `answer` の 2 つに限っています。選択肢を決めているのはこのスキーマで、それぞれの意味は TOOL_PROMPT の文章で AI に伝えます。必須は `action` だけで、「run_sql なら sql、answer なら text」という対応も文章で伝えています。
+
+TOOL_PROMPT に出てくる ok・retryable は、SQL 実行ツール（`run_sql()`）が結果に付ける項目です。SQL の誤りなら retryable を true にして、AI に書き直しを促します。
 
 ## ハーネスの中心のコード
 
