@@ -7,7 +7,7 @@ tags:
   - 生成AI
   - アドベントカレンダー
 private: true
-updated_at: '2026-12-14T07:13:18+09:00'
+updated_at: '2026-12-14T07:20:36+09:00'
 id: 8fd415b01ad4ed2f727f
 organization_url_name: null
 slide: false
@@ -80,7 +80,7 @@ AI が Markdown や HTML をきれいに出せるのは、`##` を打てば見�
 
 一方で、Excel や PowerPoint は、**文章以外のメタ情報の塊**です。Excel ならセルの位置や大きさ、書式、数式、PowerPoint ならテキストボックスの位置や色といった情報を、文章と一緒に扱わなければいけません。
 
-![人間に見える文書は同じでも、Word のファイルの中身は書式などのメタ情報が大半を占める](https://raw.githubusercontent.com/alfortx/qiita-articles/main/public/copilot-md-vs-word.png)
+![人間に見える文書は同じでも、Word のファイルの中身は書式などのメタ情報が大半を占める](https://raw.githubusercontent.com/alfortx/qiita-articles/main/public/copilot-md-vs-word-v2.png)
 
 スライド 2 枚でも大量のメタ情報を含むので、初期の Copilot の Excel や PowerPoint は、正直ほとんど使い物になりませんでした。
 
@@ -97,7 +97,7 @@ AI が Markdown や HTML をきれいに出せるのは、`##` を打てば見�
 3. まず HTML でスライドにして、全体の構成の塩梅を確認しながら微修正する
 4. そのあと PowerPoint の作成に取りかかる
 
-![会議室で 30 分しゃべってから PowerPoint に仕上げるまでの 4 ステップ](https://raw.githubusercontent.com/alfortx/qiita-articles/main/public/copilot-talk-30min.png)
+![会議室で 30 分しゃべってから PowerPoint に仕上げるまでの 4 ステップ](https://raw.githubusercontent.com/alfortx/qiita-articles/main/public/copilot-talk-30min-v2.png)
 
 前の章のとおり AI は HTML が得意なので、**まず HTML で構成を固めてから PowerPoint に進みます。** 今では、スライド作成の初手はいつもこれです。
 
@@ -123,7 +123,7 @@ Copilot は私の経緯を知らないので、返ってくるのは標準的な
 
 手直しは、スマホで始めたセッションを PC の Copilot で開いて続けます。1〜2 回の微修正で、次の会議でそのまま使える資料になります。
 
-![会議の録音・録画とホワイトボードの写真をスマホの Copilot に渡し、PC で仕上げて次の会議で共有する流れ](https://raw.githubusercontent.com/alfortx/qiita-articles/main/public/copilot-whiteboard.png)
+![会議の録音・録画とホワイトボードの写真をスマホの Copilot に渡し、PC で仕上げて次の会議で共有する流れ](https://raw.githubusercontent.com/alfortx/qiita-articles/main/public/copilot-whiteboard-v2.png)
 
 次の会議で一から説明する時間がいらなくなり、合意形成もずっと早くなりました。
 
@@ -141,7 +141,7 @@ Copilot は私の経緯を知らないので、返ってくるのは標準的な
 
 私は、Excel のつらさの根っこは、**数式というロジックが、セルの中に埋め込まれていること**にあると思っています。
 
-![画面ではただの数字の表でも、セルの中には他ファイルを参照する数式が隠れている](https://raw.githubusercontent.com/alfortx/qiita-articles/main/public/copilot-devil-excel.png)
+![画面ではただの数字の表でも、セルの中には他ファイルを参照する数式が隠れている](https://raw.githubusercontent.com/alfortx/qiita-articles/main/public/copilot-devil-excel-v2.png)
 
 行列の掛け算ひとつでもすべてのセルに数式が入り、しかもロジックがセルの中に隠れるので、全体を見える形にできません。把握するには、セルを一つひとつ見ていくしかありません。
 
